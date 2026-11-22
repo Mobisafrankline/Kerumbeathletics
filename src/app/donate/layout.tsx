@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Provide urgent financial assistance to empower rural Kenyan student-athletes from Nyamira County. Support running shoes, training kits, balanced nutrition, school fees, and competition travel. Donate directly via M-Pesa (0790 700228 - Steve Makwae Gekara) or PayPal (stevegekara04@gmail.com).",
   keywords: [
-    "kierumba athletic donate",
+    "kerumbe athletic donate",
     "kerumbe athletics donate",
     "donate to kenyan runners",
     "financial assistance kenyan athletes",

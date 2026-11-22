@@ -10,10 +10,10 @@ import BackToTop from "@/components/BackToTop";
 export const metadata: Metadata = {
   title: "About Us | Founding Story & Mission",
   description:
-    "Learn about Kerumbe Athletics Sports Club (also known as Kierumba Athletic), founded in 2020 by Chairman Steve Makwae Gekara in Nyamira County, Kenya. Discover how we empower rural school runners through coaching, gear, nutrition, and academic support.",
+    "Learn about Kerumbe Athletics Sports Club (also known as Kerumbe Athletic), founded in 2020 by Chairman Steve Makwae Gekara in Nyamira County, Kenya. Discover how we empower rural school runners through coaching, gear, nutrition, and academic support.",
   keywords: [
-    "kierumba athletic",
-    "kierumba athletics",
+    "kerumbe athletic",
+    "kerumbe athletics",
     "about kerumbe athletics",
     "steve makwae gekara",
     "nyamira athletics club",
@@ -54,8 +54,8 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-3.5 sm:space-y-4 text-muted text-sm sm:text-base leading-relaxed">
                 <p>
-                  Kerumbe Athletics Sports Club (widely recognized across the region as{" "}
-                  <strong className="text-charcoal-dark">Kierumba Athletic</strong>) was founded in 2020 by{" "}
+                  Kerumbe Athletics Sports Club (widely known locally as{" "}
+                  <strong className="text-charcoal-dark">Kerumbe Athletic</strong>) was founded in 2020 by{" "}
                   <strong className="text-charcoal-dark">Chairman Steve Makwae Gekara</strong>,
                   a passionate advocate for rural youth athletics in Kenya&apos;s high-altitude
                   Nyamira and Rift Valley regions.

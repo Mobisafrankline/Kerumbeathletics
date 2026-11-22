@@ -10,9 +10,9 @@ import { STORIES, MILESTONES } from "@/data/siteData";
 export const metadata: Metadata = {
   title: "Stories & Impact | Race Milestones & Community Updates",
   description:
-    "Read the inspiring journeys of Kerumbe Athletics Sports Club (Kierumba Athletic) runners: morning workouts and breakfast at Koradrops Academy with Director Hon. Mrs. Hellen Chepkwony, Belgut Marathon 2026 triumphs, and classroom milestones.",
+    "Read the inspiring journeys of Kerumbe Athletics Sports Club (Kerumbe Athletic) runners: morning workouts and breakfast at Koradrops Academy with Director Hon. Mrs. Hellen Chepkwony, Belgut Marathon 2026 triumphs, and classroom milestones.",
   keywords: [
-    "kierumba athletic stories",
+    "kerumbe athletic stories",
     "kerumbe athletics news",
     "koradrops academy training",
     "hon mrs hellen chepkwony",

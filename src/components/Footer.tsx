@@ -176,7 +176,7 @@ export default function Footer() {
               &copy; {year} Kerumbe Athletics Sports Club. All rights reserved.
             </p>
             <p className="text-gray-500 text-[11px] mt-0.5">
-              Also known as <span className="text-gray-400">Kierumba Athletic</span> / <span className="text-gray-400">Kerumba Athletics Sports Club</span>
+              Also known locally as <span className="text-gray-400">Kerumbe Athletic</span>
             </p>
           </div>
           <p className="text-gray-500 text-xs">

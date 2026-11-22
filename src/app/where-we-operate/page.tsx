@@ -10,9 +10,9 @@ import BackToTop from "@/components/BackToTop";
 export const metadata: Metadata = {
   title: "Where We Operate | Nyamira, Kisii, Kericho & Bomet",
   description:
-    "Kerumbe Athletics Sports Club (Kierumba Athletic) operates high-altitude running camps and school partnerships based in Nyamira County, actively scouting and developing student-athletes across Kisii, Kericho, and Bomet Counties in Kenya.",
+    "Kerumbe Athletics Sports Club (Kerumbe Athletic) operates high-altitude running camps and school partnerships based in Nyamira County, actively scouting and developing student-athletes across Kisii, Kericho, and Bomet Counties in Kenya.",
   keywords: [
-    "kierumba athletic where we operate",
+    "kerumbe athletic where we operate",
     "kerumbe athletics locations",
     "nyamira athletics training",
     "kisii youth runners",

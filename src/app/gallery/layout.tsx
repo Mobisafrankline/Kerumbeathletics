@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Explore authentic photo moments from Kerumbe Athletics Sports Club: morning workouts at Koradrops Academy, breakfast hospitality with Director Hon. Mrs. Hellen Chepkwony, Belgut Marathon 2026 finish lines, and official team kits.",
   keywords: [
-    "kierumba athletic photos",
+    "kerumbe athletic photos",
     "kerumbe athletics gallery",
     "koradrops academy athletics",
     "hon mrs hellen chepkwony",

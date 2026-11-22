@@ -31,12 +31,8 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
   },
   keywords: [
-    "kierumba athletic",
-    "kierumba athletics",
-    "kerumba athletic",
-    "kerumba athletics",
-    "kirumba athletic",
-    "kirumba athletics",
+    "kerumbe athletic",
+    "kerumbe athletics",
     "Kerumbe Athletics",
     "Kerumbe Athletics Sports Club",
     "Kerumbe Athletic",
@@ -65,7 +61,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kerumbe Athletics Sports Club | Empowering Rural Champions in Kenya",
     description:
-      "Kerumbe Athletics Sports Club (also known as Kierumba Athletic) discovers, trains, and sponsors gifted young runners from rural schools in Nyamira County, Kenya while keeping education first. We urgently need financial assistance and donations to provide running gear, nutrition, school fees, and competition travel. Support our athletes via M-Pesa (0790 700228) or PayPal (stevegekara04@gmail.com).",
+      "Kerumbe Athletics Sports Club (also known as Kerumbe Athletic) discovers, trains, and sponsors gifted young runners from rural schools in Nyamira County, Kenya while keeping education first. We urgently need financial assistance and donations to provide running gear, nutrition, school fees, and competition travel. Support our athletes via M-Pesa (0790 700228) or PayPal (stevegekara04@gmail.com).",
     url: siteUrl,
     siteName: "Kerumbe Athletics Sports Club",
     locale: "en_KE",
@@ -75,7 +71,7 @@ export const metadata: Metadata = {
         url: `${siteUrl}/images/og-share.jpg`,
         width: 1200,
         height: 630,
-        alt: "Kerumbe Athletics Sports Club (Kierumba Athletic) - Official Team & Chairman Steve Makwae",
+        alt: "Kerumbe Athletics Sports Club (Kerumbe Athletic) - Official Team & Chairman Steve Makwae",
         type: "image/jpeg",
       },
       {
@@ -131,12 +127,7 @@ const jsonLd = {
       "@id": `${siteUrl}/#organization`,
       name: "Kerumbe Athletics Sports Club",
       alternateName: [
-        "Kierumba Athletic",
-        "Kierumba Athletics",
-        "Kerumba Athletic",
-        "Kerumba Athletics",
-        "Kirumba Athletic",
-        "Kirumba Athletics",
+        "Kerumbe Athletic",
         "Kerumbe Athletics",
         "Kerumbe Athletic Sports Club",
         "Kerumbe Sports Club",
@@ -206,9 +197,9 @@ const jsonLd = {
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
       name: "Kerumbe Athletics Sports Club",
-      alternateName: "Kierumba Athletic",
+      alternateName: "Kerumbe Athletic",
       description:
-        "Official website of Kerumbe Athletics Sports Club (Kierumba Athletic). Discover our mission, student-athletes, and support our work through financial assistance and donations.",
+        "Official website of Kerumbe Athletics Sports Club (Kerumbe Athletic). Discover our mission, student-athletes, and support our work through financial assistance and donations.",
       publisher: { "@id": `${siteUrl}/#organization` },
       inLanguage: "en-KE",
     },
@@ -291,7 +282,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta property="og:title" content="Kerumbe Athletics Sports Club | Empowering Rural Champions in Kenya" />
         <meta
           property="og:description"
-          content="Kerumbe Athletics Sports Club (also known as Kierumba Athletic) discovers, trains, and sponsors gifted young runners from rural schools in Nyamira County, Kenya. Urgent financial assistance & donations needed via M-Pesa (0790 700228) or PayPal (stevegekara04@gmail.com)."
+          content="Kerumbe Athletics Sports Club (also known as Kerumbe Athletic) discovers, trains, and sponsors gifted young runners from rural schools in Nyamira County, Kenya. Urgent financial assistance & donations needed via M-Pesa (0790 700228) or PayPal (stevegekara04@gmail.com)."
         />
         <meta property="og:url" content={`${siteUrl}/`} />
         <meta property="og:site_name" content="Kerumbe Athletics Sports Club" />
@@ -302,7 +293,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Kerumbe Athletics Sports Club (Kierumba Athletic) - Official Kit & Team" />
+        <meta property="og:image:alt" content="Kerumbe Athletics Sports Club (Kerumbe Athletic) - Official Kit & Team" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Kerumbe Athletics Sports Club | Financial Assistance & Donations Appeal" />
         <meta

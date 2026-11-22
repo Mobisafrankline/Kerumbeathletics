@@ -9,9 +9,9 @@ import { CONTACT_INFO } from "@/data/siteData";
 export const metadata: Metadata = {
   title: "Contact Us & Donations Inquiries | Chairman Steve Makwae",
   description:
-    "Get in touch with Kerumbe Athletics Sports Club (Kierumba Athletic). Direct phone, WhatsApp, and M-Pesa line: +254 790 700228 (Chairman Steve Makwae Gekara). PayPal: stevegekara04@gmail.com. Based in Nyamira County, Kenya.",
+    "Get in touch with Kerumbe Athletics Sports Club (Kerumbe Athletic). Direct phone, WhatsApp, and M-Pesa line: +254 790 700228 (Chairman Steve Makwae Gekara). PayPal: stevegekara04@gmail.com. Based in Nyamira County, Kenya.",
   keywords: [
-    "contact kierumba athletic",
+    "contact kerumbe athletic",
     "contact kerumbe athletics",
     "steve makwae gekara phone",
     "0790700228",

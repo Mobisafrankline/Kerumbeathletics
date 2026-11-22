@@ -11,9 +11,9 @@ import { PROGRAMS } from "@/data/siteData";
 export const metadata: Metadata = {
   title: "What We Do | Holistic Athletics & Education Pillars",
   description:
-    "Discover the six core pillars of Kerumbe Athletics Sports Club (Kierumba Athletic): equipment & running shoes, elite coaching, academic scholarships, youth mentorship, nutritional welfare, and championship competition access in Kenya.",
+    "Discover the six core pillars of Kerumbe Athletics Sports Club (Kerumbe Athletic): equipment & running shoes, elite coaching, academic scholarships, youth mentorship, nutritional welfare, and championship competition access in Kenya.",
   keywords: [
-    "kierumba athletic programs",
+    "kerumbe athletic programs",
     "kerumbe athletics what we do",
     "kenya youth runners coaching",
     "running shoes for rural athletes",
