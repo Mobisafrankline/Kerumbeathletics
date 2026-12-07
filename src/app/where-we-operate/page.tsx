@@ -8,16 +8,18 @@ import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 
 export const metadata: Metadata = {
-  title: "Where We Operate | Nyamira, Kisii, Kericho & Bomet",
+  title: "Where We Operate | Nyamira, Kisii, Kericho, Bomet & Uasin Gishu",
   description:
-    "Kerumbe Athletics Sports Club (Kerumbe Athletic) operates high-altitude running camps and school partnerships based in Nyamira County, actively scouting and developing student-athletes across Kisii, Kericho, and Bomet Counties in Kenya.",
+    "Kerumbe Athletics Sports Club (Kerumbe Athletic) operates high-altitude running camps and school partnerships based in Nyamira County, actively scouting and developing student-athletes across Kisii, Kericho, and Bomet Counties—including training at Koradrops Academy and competing in Uasin Gishu at the 2026 Great Chepsaita Cross Country Run.",
   keywords: [
     "kerumbe athletic where we operate",
     "kerumbe athletics locations",
     "nyamira athletics training",
+    "koradrops academy location",
     "kisii youth runners",
     "kericho athletics camp",
     "bomet high altitude running",
+    "great chepsaita cross country uasin gishu",
   ],
   alternates: { canonical: "https://www.kerumbeathletic.com/where-we-operate" },
 };
@@ -72,6 +74,11 @@ export default function WhereWeOperatePage() {
                     desc: "Rift Valley Talent Development. Scouting and supporting gifted young middle-distance and cross-country runners from rural communities.",
                     primary: false,
                   },
+                  {
+                    county: "Uasin Gishu County (Championship Circuit)",
+                    desc: "National Competition Stage. Participation in the 2026 Great Chepsaita Cross Country Run in Uasin Gishu is likely to elevate our credibility, placing our rural student-athletes alongside Kenya's premier cross-country competitors.",
+                    primary: false,
+                  },
                 ].map((area) => (
                   <div key={area.county} className={`p-5 sm:p-6 rounded-xl border-l-4 ${area.primary ? "border-red bg-red/5" : "border-gray-200 bg-offwhite"}`}>
                     <div className="flex items-center gap-2 mb-2">
@@ -91,16 +98,49 @@ export default function WhereWeOperatePage() {
 
             <div className="space-y-5">
               <div className="relative h-60 sm:h-72 rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/images/kericho-college.jpg" alt="Kericho Teachers Training College" fill className="object-cover" />
+                <Image src="/images/chepsaita-team-2026.jpg" alt="Kerumbe Athletics at the 2026 Great Chepsaita Cross Country Run in Uasin Gishu" fill className="object-cover" />
                 <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 bg-black/75 backdrop-blur-xs text-white text-xs font-heading font-bold px-3 py-1.5 rounded-lg">
-                  Kericho Teachers Training College
+                  2026 Great Chepsaita Cross Country Run (Uasin Gishu)
                 </div>
               </div>
-              <div className="relative h-52 sm:h-56 rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/images/belgut-finish-gantry.jpg" alt="Belgut Marathon 2026 Finish" fill className="object-cover" />
-                <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 bg-black/75 backdrop-blur-xs text-white text-xs font-heading font-bold px-3 py-1.5 rounded-lg">
-                  Belgut Marathon - 2026 &amp; Kericho Marathon - 2026
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div className="relative h-48 sm:h-52 rounded-2xl overflow-hidden shadow-xl">
+                  <Image src="/images/kericho-college.jpg" alt="Kericho Teachers Training College" fill className="object-cover" />
+                  <div className="absolute bottom-3 left-3 bg-black/75 backdrop-blur-xs text-white text-[11px] font-heading font-bold px-2.5 py-1 rounded-lg">
+                    Kericho Teachers Training College
+                  </div>
                 </div>
+                <div className="relative h-48 sm:h-52 rounded-2xl overflow-hidden shadow-xl">
+                  <Image src="/images/belgut-finish-gantry.jpg" alt="Belgut Marathon 2026 Finish" fill className="object-cover" />
+                  <div className="absolute bottom-3 left-3 bg-black/75 backdrop-blur-xs text-white text-[11px] font-heading font-bold px-2.5 py-1 rounded-lg">
+                    Belgut &amp; Kericho Marathons 2026
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-offwhite rounded-2xl p-4 sm:p-5 border border-gray-200 shadow-sm">
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <div>
+                    <p className="text-[10px] font-heading font-bold uppercase tracking-wider text-red">Training Hub Map</p>
+                    <h3 className="font-heading font-black text-sm sm:text-base text-charcoal-dark">
+                      Koradrops Academy Primary School
+                    </h3>
+                  </div>
+                  <span className="bg-charcoal-dark text-white text-[10px] font-heading font-bold px-2.5 py-1 rounded-full">
+                    Sondu / Litein Corridor
+                  </span>
+                </div>
+                <div className="relative h-64 sm:h-72 rounded-xl overflow-hidden bg-gray-100 border border-gray-200">
+                  <Image
+                    src="/images/koradrops-academy-map.jpg"
+                    alt="Map showing Koradrops Academy Primary School between Sondu, Litein, Kericho, and Nyamira"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+                <p className="text-muted text-xs leading-relaxed mt-3">
+                  Positioned along the high-altitude corridor connecting Nyamira, Kisii, Kericho, and Bomet Counties near Sondu and Litein, Koradrops Academy hosts regular morning training sessions and athlete welfare programs.
+                </p>
               </div>
 
               <div className="bg-charcoal-dark rounded-2xl p-6 sm:p-7 text-white">

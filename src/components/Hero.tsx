@@ -136,7 +136,7 @@ export default function Hero() {
       {/* Slide Index & Dots Indicator */}
       <div className="absolute right-4 sm:right-8 bottom-28 sm:bottom-28 z-20 flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/15">
         <span className="text-[10px] font-heading font-bold text-gray-300 tracking-wider">
-          0{current + 1} / 0{HERO_SLIDES.length}
+          {String(current + 1).padStart(2, "0")} / {String(HERO_SLIDES.length).padStart(2, "0")}
         </span>
         <div className="flex items-center gap-1.5 pl-1.5 border-l border-white/20">
           {HERO_SLIDES.map((_, i) => (

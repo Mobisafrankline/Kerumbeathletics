@@ -6,7 +6,7 @@ Official web platform for **Kerumbe Athletics Sports Club** (Kenya), built with 
 
 ## About the Project
 
-Kerumbe Athletics Sports Club, founded by Chairman **Steve Makwae Gekara**, discovers, mentors, and supports gifted young runners from rural primary and secondary schools across Kenya. The club provides running gear, nutrition, academic mentorship, and access to regional and national competitions (including the **Belgut Marathon - 2026** and **Kericho Marathon - 2026**), ensuring talent is nurtured without sacrificing academic education.
+Kerumbe Athletics Sports Club, founded by Chairman **Steve Makwae Gekara**, discovers, mentors, and supports gifted young runners from rural primary and secondary schools across Kenya. The club provides running gear, nutrition, academic mentorship, and access to regional and national competitions (including the **2026 Great Chepsaita Cross Country Run** in Uasin Gishu, **Belgut Marathon - 2026**, and **Kericho Marathon - 2026**), ensuring talent is nurtured without sacrificing academic education.
 
 - **Website:** [www.kerumbeathletic.com](https://www.kerumbeathletic.com)
 - **Primary Base & Headquarters:** Nyamira County, Kenya

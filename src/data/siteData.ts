@@ -25,7 +25,9 @@ export const NAV_LINKS: NavLink[] = [
 ];
 
 export const HERO_SLIDES: string[] = [
+  "/images/chepsaita-team-2026.jpg",
   "/images/koradrops-team-coach.jpg",
+  "/images/chepsaita-bibs-2026.jpg",
   "/images/belgut-finish-gantry.jpg",
   "/images/club-uniforms-kit.jpg",
   "/images/koradrops-athletes-lineup.jpg",
@@ -60,6 +62,7 @@ export const HERO_STATS: Stat[] = [
 ];
 
 export const TRUST_ITEMS: string[] = [
+  "2026 Great Chepsaita Cross Country Run (Uasin Gishu)",
   "Belgut Marathon - 2026 Finishers",
   "Kericho Marathon - 2026 Competitors",
   "Primary Base: Nyamira County",
@@ -152,12 +155,12 @@ export const PROGRAMS: Program[] = [
     summary:
       "Covering entry fees, transport, and lodging for local, county, and national athletic championships.",
     description:
-      "Rural athletes often miss life-changing championships simply because they cannot afford the entry fee or the bus fare to the host stadium. Kerumbe pays for race registration, team transport, lodging, and meals during competitive meets such as the Belgut Marathon - 2026 and Kericho Marathon - 2026.",
+      "Rural athletes often miss life-changing championships simply because they cannot afford the entry fee or the bus fare to the host stadium. Kerumbe pays for race registration, team transport, lodging, and meals during competitive meets such as the 2026 Great Chepsaita Cross Country Run in Uasin Gishu, the Belgut Marathon - 2026, and the Kericho Marathon - 2026.",
     highlights: [
       "Official race registration & Athletics Kenya bib numbers",
-      "Chartered team travel to county and national circuits",
+      "Chartered team travel to county and national circuits including Uasin Gishu",
       "Safe accommodation and meal allowances during away meets",
-      "Direct exposure to national team scouts and international managers",
+      "Direct exposure to national team scouts and elevated club credibility",
     ],
   },
 ];
@@ -186,10 +189,10 @@ export const MILESTONES: Milestone[] = [
   },
   {
     year: "2026",
-    title: "Belgut Marathon - 2026 & Kericho Marathon - 2026",
-    subtitle: "Sharing the Stage with Olympic Icons",
+    title: "Great Chepsaita Cross Country Run, Belgut & Kericho Marathons",
+    subtitle: "Elevating National Credibility Across the Rift Valley",
     description:
-      "Kerumbe athletes made a landmark impression at the Belgut Marathon - 2026 and Kericho Marathon - 2026 in high-altitude Rift Valley. Competing alongside Olympic champion Ezekiel Kemboi and national legends, our young runners finished strongly with medals and official honors.",
+      "Participation in the 2026 Great Chepsaita Cross Country Run in Uasin Gishu—alongside strong showings at the Belgut Marathon - 2026 and Kericho Marathon - 2026—continues to elevate Kerumbe Athletics Sports Club's credibility. Competing on Kenya's premier cross-country stage and alongside Olympic champion Ezekiel Kemboi showcases our young runners on a national platform.",
   },
   {
     year: "Future",
@@ -201,6 +204,20 @@ export const MILESTONES: Milestone[] = [
 ];
 
 export const STORIES: Story[] = [
+  {
+    id: "great-chepsaita-cross-country-2026",
+    title: "2026 Great Chepsaita Cross Country Run: Elevating Our Credibility in Uasin Gishu",
+    category: "National Cross Country",
+    date: "December 2026",
+    image: "/images/chepsaita-team-2026.jpg",
+    summary:
+      "Participation in the 2026 Great Chepsaita Cross Country Run in Uasin Gishu is likely to elevate our credibility as a grassroots Kenyan athletics club nurturing rural talent.",
+    content: [
+      "Participation in the 2026 Great Chepsaita Cross Country Run in Uasin Gishu is likely to elevate our credibility across Kenya's athletics landscape. Led by Chairman and Coach Steve Makwae Gekara, Kerumbe Athletics Sports Club traveled from our highland base to Uasin Gishu County—the historic heartland of Kenyan distance running—to field our young student-athletes on one of the country's most respected cross-country stages.",
+      "Wearing official competition bibs and representing rural schools from Nyamira, Kisii, Kericho, and Bomet Counties, our young runners stood alongside elite national talent and thousands of spectators. From team preparations in Eldoret to lining up at the Chepsaita course in official race kits, the experience demonstrated that disciplined grassroots coaching prepares rural youth to compete anywhere.",
+      "Competing in prestigious, nationally recognized events like the Great Chepsaita Cross Country Run builds lasting trust with schools, community partners, athletics scouts, and supporters worldwide—proving that every contribution to Kerumbe Athletics translates directly into real opportunity on Kenya's biggest athletic stages.",
+    ],
+  },
   {
     id: "koradrops-academy-training-breakfast",
     title: "Morning Training & Breakfast Hospitality at Koradrops Academy",
@@ -258,6 +275,38 @@ export const STORIES: Story[] = [
 ];
 
 export const GALLERY_IMAGES: GalleryImage[] = [
+  {
+    src: "/images/chepsaita-team-2026.jpg",
+    alt: "Chairman Steve Makwae and Kerumbe Athletics young runners beside the Great Chepsaita Cross Country Run banner in Uasin Gishu",
+    caption: "Team Kerumbe at 2026 Great Chepsaita Cross Country Run, Uasin Gishu",
+    category: "competition",
+    large: true,
+  },
+  {
+    src: "/images/chepsaita-bibs-2026.jpg",
+    alt: "Chairman Steve Makwae with young Kerumbe athletes in official red Chepsaita Cross Country shirts and race bibs",
+    caption: "2026 Great Chepsaita Cross Country Run — Official Race Bibs",
+    category: "competition",
+    large: true,
+  },
+  {
+    src: "/images/chepsaita-venue-2026.jpg",
+    alt: "Chairman Steve Makwae with young runners preparing at the Great Chepsaita Cross Country Run grounds",
+    caption: "Pre-Race Preparation at Chepsaita Grounds, Uasin Gishu",
+    category: "competition",
+  },
+  {
+    src: "/images/chepsaita-eldoret-team.jpg",
+    alt: "Chairman Steve Makwae with Kerumbe athletes in Eldoret wearing official Kerumbe Athletics Sports Club cap",
+    caption: "Team Kerumbe in Eldoret En Route to Chepsaita",
+    category: "competition",
+  },
+  {
+    src: "/images/chepsaita-uasin-gishu-trip.jpg",
+    alt: "Chairman Steve Makwae and athletes traveling through Uasin Gishu County for the 2026 Great Chepsaita Cross Country Run",
+    caption: "Uasin Gishu Championship Travel Squad",
+    category: "competition",
+  },
   {
     src: "/images/koradrops-team-coach.jpg",
     alt: "Young runners and Chairman Steve Makwae at Koradrops Academy playground",

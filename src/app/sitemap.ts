@@ -4,9 +4,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.kerumbeathletic.com";
 
   // Use real fixed dates so Googlebot sees accurate "last updated" signals
-  const today = new Date("2026-11-21");
-  const thisMonth = new Date("2026-11-20");
-  const lastMonth = new Date("2026-11-15");
+  const today = new Date("2026-12-07");
+  const thisMonth = new Date("2026-12-07");
+  const lastMonth = new Date("2026-11-21");
 
   return [
     // Core pages — highest priority
